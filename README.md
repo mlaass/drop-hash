@@ -28,14 +28,14 @@ same as the state's. The rules have traps that are easy to get wrong:
 ## Install
 
 ```sh
-npm install drop-hash
-npx drop-match --help
+npm install @mlaass/drop-hash
+npx -p @mlaass/drop-hash drop-match --help
 ```
 
 ## Use it as a library
 
 ```js
-import { hashSingle, hashNDZ, hashNameVIN, uploadFileName } from "drop-hash";
+import { hashSingle, hashNDZ, hashNameVIN, uploadFileName } from "@mlaass/drop-hash";
 
 await hashSingle("email", " Anna.Smith@Domain.com ");
 // { normalised: "anna.smith@domain.com", hash: "KA18MT/ph6IHYjzT9zwETySDQyvSh87YuoSBpOQtkhE=" }
