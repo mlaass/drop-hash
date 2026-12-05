@@ -1,6 +1,6 @@
 {
   "name": "@mlaass/drop-hash",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Normalise and SHA-256/Base64 hash identifiers for California's DROP data-broker lists. Spec v1.3.0, 49 official vectors.",
   "type": "module",
   "main": "src/drophash.js",
