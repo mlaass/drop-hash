@@ -25,10 +25,17 @@ same as the state's. The rules have traps that are easy to get wrong:
   the concatenated plain text gives a different value.
 - **Encoding:** Base64 of the raw SHA-256 digest, not hex.
 
+## Install
+
+```sh
+npm install drop-hash
+npx drop-match --help
+```
+
 ## Use it as a library
 
 ```js
-import { hashSingle, hashNDZ, hashNameVIN, uploadFileName } from "./src/drophash.js";
+import { hashSingle, hashNDZ, hashNameVIN, uploadFileName } from "drop-hash";
 
 await hashSingle("email", " Anna.Smith@Domain.com ");
 // { normalised: "anna.smith@domain.com", hash: "KA18MT/ph6IHYjzT9zwETySDQyvSh87YuoSBpOQtkhE=" }

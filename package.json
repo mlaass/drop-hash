@@ -1,13 +1,43 @@
 {
   "name": "drop-hash",
   "version": "0.1.0",
-  "description": "Normalise and hash identifiers for California's DROP (Delete Request and Opt-out Platform), spec v1.3.0, with the official test vectors.",
+  "description": "Normalise and SHA-256/Base64 hash identifiers for California's DROP data-broker lists. Spec v1.3.0, 49 official vectors.",
   "type": "module",
   "main": "src/drophash.js",
   "exports": "./src/drophash.js",
-  "bin": { "drop-match": "bin/drop-match.mjs" },
-  "scripts": { "test": "node test/vectors.test.mjs && node test/cli.test.mjs" },
-  "engines": { "node": ">=20" },
+  "bin": {
+    "drop-match": "bin/drop-match.mjs"
+  },
+  "files": [
+    "src/",
+    "bin/",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node test/vectors.test.mjs && node test/cli.test.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mlaass/drop-hash.git"
+  },
+  "homepage": "https://github.com/mlaass/drop-hash#readme",
+  "bugs": "https://github.com/mlaass/drop-hash/issues",
+  "author": "Top Focus Labs",
   "license": "MIT",
-  "keywords": ["drop", "delete-act", "ccpa", "calprivacy", "data-broker", "sha256", "privacy"]
+  "keywords": [
+    "drop",
+    "delete-act",
+    "ccpa",
+    "calprivacy",
+    "data-broker",
+    "sha256",
+    "base64",
+    "normalization",
+    "privacy",
+    "deletion-request"
+  ]
 }
